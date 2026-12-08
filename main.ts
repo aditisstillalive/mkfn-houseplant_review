@@ -11,7 +11,8 @@ const CANDIDATES: string[] = [
   "Talks to me daily, waters me monthly. That's 30 compliments per sip. I'd trade the pep talks for one glass.",
   "Watered me once, posted it for 41 likes. I got none of the likes. Or the water since.",
   // Revised pick: opens on who is reviewing (criteria 1-2), one number, punchline last (3).
-  "Pothos review: two stars. You bought me a $40 grow light and aimed it at the cat's bed. The cat has never looked better.",
+  // Review pass: adds the watering habit so the line covers water, light and neglect.
+  "Pothos review: two stars. You water me only when I droop, and aimed my $40 grow light at the cat's bed. The cat has never looked better.",
   "Turns me a quarter turn each Sunday so my good side faces guests. My good side is dying. The guests have noticed.",
 ];
 
